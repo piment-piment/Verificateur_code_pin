@@ -76,7 +76,7 @@ def new_passe(alphabet, alphabet_upper, chiffres, caractere_spe, liste_noir):
             print("Mot de passe trop court.")
         if suite_previsible == False:
             print("A mince, tu viens d'écrire dans ton mot de passe un ou plusieurs élément(s) qui" \
-            " sont dans la liste noir des mots de passe les plus utilisés... \nChange le immédiatement.")
+            " sont dans la liste noir des mots de passe les plus utilisés... \nChange le immédiatement !")
     if len(mot) == 12:
         print(f"Mot de passe correct, et tout juste 12 caractères, {mot} !")
     if len(mot) >= 14:
